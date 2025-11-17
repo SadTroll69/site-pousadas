@@ -1,0 +1,15 @@
+
+body { margin:0; font-family:Arial; background:#fff7e6; }
+.topbar { background:#ff8c00; padding:15px; color:white; display:flex; justify-content:space-between; }
+.topbar a { color:white; margin-left:10px; text-decoration:none; }
+.hero { background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e'); background-size:cover;
+ padding:80px 20px; color:white; text-align:center; text-shadow:0 0 10px black; }
+.filtros { display:flex; justify-content:center; gap:10px; padding:20px; }
+.filtros input, .filtros select { padding:10px; border-radius:5px; border:1px solid #ccc; }
+.grid { width:90%; margin:20px auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+.card { background:white; border-radius:10px; overflow:hidden; box-shadow:0 3px 10px #0002; transition:.3s; }
+.card:hover { transform:scale(1.03); }
+.card img { width:100%; height:180px; object-fit:cover; }
+.card .conteudo { padding:15px; }
+.card a { display:block; margin-top:10px; background:#ff8c00; padding:10px; text-align:center; color:white; text-decoration:none; border-radius:5px; }
+.rodape { background:#ff8c00; color:white; text-align:center; padding:10px; margin-top:30px; }

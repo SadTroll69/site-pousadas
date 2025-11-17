@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Detalhes da Pousada</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar"><h1>Detalhes da Pousada</h1></header>
+
+<div id="conteudo" style="width:90%;margin:20px auto;"></div>
+
+<script>
+const id = new URLSearchParams(window.location.search).get('id');
+fetch('data/pousadas.json')
+.then(r=>r.json())
+.then(d=>{
+    const p = d.find(x=>x.id==id);
+    document.getElementById('conteudo').innerHTML = `
+        <h2>${p.nome}</h2>
+        <img src="${p.imagem}" style="width:100%;border-radius:10px;margin-top:10px;">
+        <p><b>Cidade:</b> ${p.cidade}</p>
+        <p><b>Estado:</b> ${p.estado}</p>
+        <p><b>Preço:</b> R$ ${p.preco}</p>
+        <h3>Localização</h3>
+        <iframe src="${p.map}" width="100%" height="300" style="border:0;"></iframe>
+    `;
+});
+</script>
+
+</body>
+</html>

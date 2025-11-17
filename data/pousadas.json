@@ -1,0 +1,21 @@
+
+[
+    {
+        "id":1,
+        "nome":"Pousada Mar Azul",
+        "cidade":"Ubatuba",
+        "estado":"SP",
+        "preco":220,
+        "imagem":"https://picsum.photos/400/300?1",
+        "map":"https://maps.google.com/?q=Ubatuba"
+    },
+    {
+        "id":2,
+        "nome":"Pousada Costa Dourada",
+        "cidade":"Fortaleza",
+        "estado":"CE",
+        "preco":180,
+        "imagem":"https://picsum.photos/400/300?2",
+        "map":"https://maps.google.com/?q=Fortaleza"
+    }
+]
